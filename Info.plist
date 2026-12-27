@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0"><dict>
+<key>NSLocalNetworkUsageDescription</key><string>Find your other Dots device to switch earbuds.</string>
+<key>NSBonjourServices</key><array><string>_dotsbuds._tcp</string></array>
+<key>CFBundleExecutable</key><string>Dots</string>
+<key>CFBundleIdentifier</key><string>local.dots.earbuds</string>
+<key>CFBundleName</key><string>Dots</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>CFBundleShortVersionString</key><string>1.0</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>NSBluetoothAlwaysUsageDescription</key><string>Connect your chosen earbuds and receive nearby Dots commands.</string>
+<key>LSUIElement</key><true/>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+</dict></plist>
